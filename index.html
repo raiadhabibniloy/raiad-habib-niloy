@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal profile of Raiad Habib Niloy, a student based in Chattogram, Bangladesh.">
+  <meta name="author" content="Raiad Habib Niloy">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Raiad Habib Niloy | Personal Profile">
+  <meta property="og:description" content="Student based in Chattogram, Bangladesh.">
+  <meta property="og:type" content="profile">
+  <title>Raiad Habib Niloy | Personal Profile</title>
+  <style>
+    :root { color-scheme: dark; --bg:#081321; --panel:#101f33; --muted:#a8b7ca; --accent:#69b7ff; --line:#263a52; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:#f4f8ff; background:radial-gradient(ellipse at top,#173c68 0%,#0b1a2c 42%,var(--bg) 78%); }
+    main { width:min(920px, calc(100% - 32px)); margin:56px auto; }
+    .card { overflow:hidden; border:1px solid var(--line); border-radius:26px; background:rgba(16,31,51,.92); box-shadow:0 24px 70px rgba(0,0,0,.28); }
+    .hero { display:grid; grid-template-columns: minmax(180px,260px) 1fr; gap:34px; align-items:center; padding:42px; }
+    .portrait { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; border-radius:20px; border:1px solid #52718f; background:#0759e8; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.75rem; font-weight:700; }
+    h1 { margin:12px 0 8px; font-size:clamp(2rem,5vw,3.4rem); line-height:1.08; letter-spacing:-.04em; }
+    .subtitle { color:var(--muted); font-size:1.1rem; margin:0 0 24px; }
+    .intro { color:#d6e1ee; line-height:1.7; max-width:52ch; }
+    .button { display:inline-flex; align-items:center; gap:9px; margin-top:16px; padding:12px 17px; border-radius:12px; color:#071626; background:var(--accent); text-decoration:none; font-weight:750; }
+    .details { border-top:1px solid var(--line); padding:30px 42px 38px; }
+    h2 { font-size:1.05rem; margin:0 0 18px; }
+    dl { display:grid; grid-template-columns:170px 1fr; gap:13px 20px; margin:0; }
+    dt { color:var(--muted); } dd { margin:0; color:#f4f8ff; }
+    footer { text-align:center; color:#8397af; font-size:.85rem; padding:22px; }
+    @media (max-width:650px) { main { margin:20px auto; } .hero { grid-template-columns:1fr; padding:24px; gap:22px; } .portrait { width:min(230px,75%); margin:auto; } .details { padding:24px; } dl { grid-template-columns:1fr; gap:5px; } dd { margin-bottom:12px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <section class="hero">
+        <img class="portrait" src="profile.jpg" alt="Portrait of Raiad Habib Niloy">
+        <div>
+          <div class="eyebrow">Personal Profile</div>
+          <h1>Raiad Habib Niloy</h1>
+          <p class="subtitle">Student · Chattogram, Bangladesh</p>
+          <p class="intro">Welcome to my personal profile. I am a student based in Chattogram, Bangladesh, with an educational background in Diploma in Computer Science and Engineering (CSE) and a Bachelor of Arts (B.A.) degree.</p>
+          <a class="button" href="https://www.linkedin.com/in/raiad-habib-niloy-a891103a3/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+        </div>
+      </section>
+      <section class="details">
+        <h2>Profile Details</h2>
+        <dl>
+          <dt>Full name</dt><dd>Raiad Habib Niloy</dd>
+          <dt>Location</dt><dd>Chattogram, Bangladesh</dd>
+          <dt>Occupation</dt><dd>Student</dd>
+          <dt>Education</dt><dd>Diploma in Computer Science and Engineering (CSE); Bachelor of Arts (B.A.)</dd>
+          <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/raiad-habib-niloy-a891103a3/" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">linkedin.com/in/raiad-habib-niloy-a891103a3</a></dd>
+        </dl>
+      </section>
+    </article>
+    <footer>© <span id="year">2026</span> Raiad Habib Niloy</footer>
+  </main>
+</body>
+</html>
